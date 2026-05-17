@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)file:///H:/8THh/WEB(4102)/SITE/Fynix/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fynix Gaming</title>
+
+<link href="./Fynix Gaming_files/css2" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Orbitron',sans-serif;
+}
+
+body{
+  background:#0b0f1a;
+  color:#fff;
+}
+
+/* NAVBAR */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  position:sticky;
+  top:0;
+  background:rgba(0,0,0,0.8);
+  backdrop-filter: blur(10px);
+}
+
+header h1{
+  color:#22c55e;
+  letter-spacing:2px;
+}
+
+nav a{
+  margin:0 15px;
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#22c55e;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px 60px;
+}
+
+.hero h2{
+  font-size:55px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  color:#aaa;
+}
+
+.hero button{
+  margin-top:20px;
+  padding:12px 30px;
+  border:none;
+  background:#22c55e;
+  color:black;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.hero button:hover{
+  transform:scale(1.05);
+}
+
+/* CATEGORIES */
+.categories{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  padding:60px;
+}
+
+.cat{
+  background:#111827;
+  padding:40px;
+  text-align:center;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.cat:hover{
+  transform:translateY(-10px);
+  background:#1f2937;
+}
+
+/* PRODUCTS */
+.products{
+  padding:60px;
+}
+
+.products h2{
+  margin-bottom:30px;
+}
+
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#111827;
+  padding:20px;
+  border-radius:10px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.card button{
+  margin-top:10px;
+  padding:10px;
+  background:#22c55e;
+  border:none;
+  cursor:pointer;
+}
+
+/* PROMO */
+.promo{
+  margin:60px;
+  padding:60px;
+  text-align:center;
+  background:linear-gradient(to right,#000,#111);
+  border-radius:10px;
+}
+
+.promo h2{
+  font-size:35px;
+}
+
+/* ABOUT */
+.about{
+  padding:60px;
+  text-align:center;
+}
+
+/* FOOTER */
+footer{
+  background:#111;
+  padding:30px;
+  text-align:center;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>FYNIX</h1>
+  <nav>
+    <a href="file:///H:/8THh/WEB(4102)/SITE/Fynix/index.html#">Home</a>
+    <a href="file:///H:/8THh/WEB(4102)/SITE/Fynix/index.html#">Shop</a>
+    <a href="file:///H:/8THh/WEB(4102)/SITE/Fynix/index.html#">Categories</a>
+    <a href="file:///H:/8THh/WEB(4102)/SITE/Fynix/index.html#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>LEVEL UP YOUR GAME</h2>
+    <p>Premium Gaming Accessories</p>
+    <button>Shop Now</button>
+  </div>
+  <img src="https://via.placeholder.com/400" alt="">
+</section>
+
+<section class="categories">
+  <div class="cat">Gaming Mouse</div>
+  <div class="cat">Gaming Chair</div>
+  <div class="cat">Mouse Pad</div>
+  <div class="cat">Console</div>
+</section>
+
+<section class="products">
+
+    
+<style>
+.products{
+  padding:80px 60px;
+  background:#0b0f1a;
+  color:#fff;
+  font-family:'Orbitron',sans-serif;
+}
+
+.products h2{
+  margin-bottom:40px;
+  font-size:30px;
+}
+
+/* GRID */
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+/* CARD */
+.card{
+  background:#111827;
+  border-radius:15px;
+  overflow:hidden;
+  position:relative;
+  transition:0.4s;
+}
+
+/* GLOW */
+.card::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(120deg,transparent,#22c55e,transparent);
+  opacity:0;
+  transition:0.4s;
+}
+
+.card:hover::before{
+  opacity:0.25;
+}
+
+/* LIFT */
+.card:hover{
+  transform:translateY(-12px) scale(1.03);
+}
+
+/* IMAGE */
+.img-box{
+  overflow:hidden;
+}
+
+.img-box img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  transition:0.5s;
+}
+
+/* ZOOM */
+.card:hover img{
+  transform:scale(1.15) rotate(1deg);
+}
+
+/* CONTENT */
+.card-content{
+  padding:20px;
+  text-align:center;
+}
+
+.price{
+  color:#22c55e;
+  font-weight:bold;
+  margin:10px 0;
+}
+
+/* BUTTON */
+.card button{
+  padding:10px 20px;
+  border:none;
+  background:#22c55e;
+  color:black;
+  cursor:pointer;
+  border-radius:5px;
+  transition:0.3s;
+}
+
+.card button:hover{
+  background:#16a34a;
+  transform:scale(1.05);
+}
+
+/* BADGE */
+.badge{
+  position:absolute;
+  top:10px;
+  left:10px;
+  background:#22c55e;
+  color:black;
+  padding:5px 10px;
+  font-size:12px;
+  border-radius:5px;
+}
+
+/* FADE-IN ANIMATION */
+.card{
+  opacity:0;
+  transform:translateY(30px);
+  animation:fadeUp 0.6s ease forwards;
+}
+
+.card:nth-child(2){animation-delay:0.2s;}
+.card:nth-child(3){animation-delay:0.4s;}
+.card:nth-child(4){animation-delay:0.6s;}
+
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+</style>
+
+<h2>🔥 Featured Products</h2>
+
+<div class="product-grid">
+
+  <div class="card">
+    <div class="badge">HOT</div>
+    <div class="img-box">
+      <img src="./Fynix Gaming_files/photo-1615663245857-ac93bb7c39e7">
+    </div>
+    <div class="card-content">
+      <p>Gaming Mouse</p>
+      <p class="price">$250</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="badge">SALE</div>
+    <div class="img-box">
+      <img src="./Fynix Gaming_files/photo-1598550476439-6847785fcea6">
+    </div>
+    <div class="card-content">
+      <p>Gaming Chair</p>
+      <p class="price">$19500</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="badge">NEW</div>
+    <div class="img-box">
+      <img src="./Fynix Gaming_files/photo-1587202372775-e229f172b9d7">
+    </div>
+    <div class="card-content">
+      <p>casing</p>
+      <p class="price">$5500</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="badge">PRO</div>
+    <div class="img-box">
+      <img src="./Fynix Gaming_files/photo-1606813907291-d86efa9b94db">
+    </div>
+    <div class="card-content">
+      <p>PS5</p>
+      <p class="price">$125,000</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+<section class="promo">
+  <h2>🔥 Get 20% Off Gaming Chairs</h2>
+  <button>Shop Now</button>
+</section>
+
+<section class="about">
+  <h2>About Fynix Gaming</h2>
+  <p>We provide high quality gaming accessories for pro gamers.</p>
+</section>
+
+<footer>
+  <p>© 2026 Fynix Gaming</p>
+</footer>
+
+
+</body></html>
